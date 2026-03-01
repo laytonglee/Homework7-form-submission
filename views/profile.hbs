@@ -1,0 +1,39 @@
+<div class="w-full max-w-md mx-auto">
+  <div class="bg-white shadow-lg rounded-2xl p-8 text-center">
+    <h1 class="text-2xl font-bold text-green-600 mb-4">Welcome, {{name}}!</h1>
+
+    <!-- Profile Picture -->
+    <div class="mb-6">
+      <img
+        src="{{imagePath}}"
+        alt="Profile Picture"
+        class="w-32 h-32 rounded-full object-cover mx-auto border-4 border-blue-200 shadow"
+      />
+    </div>
+
+    <!-- Registration Summary -->
+    <div class="text-left space-y-3 bg-gray-50 rounded-lg p-5">
+      <h2 class="text-lg font-semibold text-gray-800 mb-2">Registration Details</h2>
+      <div class="flex justify-between">
+        <span class="text-gray-500 font-medium">Name:</span>
+        <span class="text-gray-800">{{name}}</span>
+      </div>
+      <div class="flex justify-between">
+        <span class="text-gray-500 font-medium">Email:</span>
+        <span class="text-gray-800">{{email}}</span>
+      </div>
+      <div class="flex justify-between">
+        <span class="text-gray-500 font-medium">Course:</span>
+        <span class="text-gray-800">{{course}}</span>
+      </div>
+    </div>
+
+    <!-- Back Link -->
+    <a
+      href="/register"
+      class="inline-block mt-6 text-blue-600 hover:text-blue-800 font-medium transition duration-200"
+    >
+      &larr; Register Another User
+    </a>
+  </div>
+</div>
